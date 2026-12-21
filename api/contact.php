@@ -13,9 +13,9 @@ if (!empty($_POST['website'])) {
     exit;
 }
 
-// reCAPTCHA server-side verification
-// Swap the secret key below with your real one from g.co/recaptcha
-$recaptcha_secret   = '6LcR_v0sAAAAAHv78ctyWlYj5S-jF4E3bVkqjgsz';
+// reCAPTCHA server-side verification (secret lives in the git-ignored config.php)
+require_once __DIR__ . '/config.php';
+$recaptcha_secret   = RECAPTCHA_SECRET_CONTACT;
 $recaptcha_response = $_POST['g-recaptcha-response'] ?? '';
 
 if (empty($recaptcha_response)) {

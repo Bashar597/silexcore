@@ -4,7 +4,7 @@ session_start();
 require_post();
 
 // reCAPTCHA verification
-$recaptcha_secret = '6LeYRAEtAAAAADjPTAbJ2O51B__dN-jn-INw51fX';
+$recaptcha_secret = RECAPTCHA_SECRET_ACCOUNT; // defined in the git-ignored config.php
 $recaptcha_token  = $_POST['g-recaptcha-response'] ?? '';
 if ($recaptcha_secret !== 'RECAPTCHA_SECRET_KEY_HERE') {
     $verify = file_get_contents('https://www.google.com/recaptcha/api/siteverify?secret=' .

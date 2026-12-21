@@ -65,6 +65,11 @@ function zoho_access_token(): string {
 // ── EasyPost (Shipping) ────────────────────────────────────
 define('EASYPOST_API_KEY', 'YOUR_EASYPOST_PRODUCTION_KEY');
 
+// ── Google reCAPTCHA v2 (g.co/recaptcha/admin) ─────────────
+// Server-side secret keys. Site keys stay in the HTML (they are public).
+define('RECAPTCHA_SECRET_CONTACT', 'YOUR_CONTACT_FORM_RECAPTCHA_SECRET');
+define('RECAPTCHA_SECRET_ACCOUNT', 'YOUR_ACCOUNT_FORM_RECAPTCHA_SECRET');
+
 // ── Email (SMTP) ───────────────────────────────────────────
 define('MAIL_HOST',     'mail.example.com');
 define('MAIL_PORT',     587);
